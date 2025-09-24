@@ -1,3 +1,7 @@
 src/datas/
 *.pt
 *.csv.gz
+src/datas/
+*.pt
+*.csv.gz
+__pycache__/
