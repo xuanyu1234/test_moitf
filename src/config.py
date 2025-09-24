@@ -45,7 +45,7 @@ parser.add_argument('--ablate_kd', type=int, default=0, help='Set 1 to ablate KD
 parser.add_argument('--ablate_pairwise', type=int, default=0, help='Set 1 to ablate pairwise messaging (equivalent to use_pairwise=0)')
 parser.add_argument('--ablate_injection', type=int, default=0, help='Set 1 to ablate injection entirely (halo_scale=0)')
 parser.add_argument('--align_weighting', type=str, default='auto', help="Alignment weight scheme: 'auto' (server w_km) or 'uniform'")
-
+##
 # ---- Alignment / Prototype settings ----
 # parser.add_argument('--lambda_align', type=float, default=0.02,
 #                     help='Weight for prototype alignment loss')
